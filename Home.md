@@ -1,4 +1,4 @@
-# **Welcome to the Adorable IO / LMHT wiki!**
+# Welcome to the Adorable IO / LMHT wiki!
 
 At Adorable IO, we are beginning to set up a process for moving this open source project forward!
 
