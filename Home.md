@@ -1,0 +1,6 @@
+# **Welcome to the Adorable IO / LMHT wiki!**
+
+At Adorable IO, we are beginning to set up a process for moving this open source project forward!
+
+So far, we have one person who is designated to responding to any questions or feedback sent to our email account.  This email contact (lmht@adorable.io) will be displayed on the site for people to easily get in touch with us.  The email system is intended for users who do not have experience using Github, but also for anyone in the world to provide quick feedback.  Being that our audience will mostly be Spanish speakers, we expect that some of the emails will be written in Spanish.  With this in mind, we have chosen a team member who speaks Spanish to be the primary responder to emails.  She will be assisted by one other person, to make sure that the emails are responded to in a reasonable amount of time (within a couple of days).
+
